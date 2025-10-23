@@ -1,0 +1,98 @@
+/* --- Lien d'accessibilité --- */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #004080;
+  color: white;
+  padding: 8px;
+  z-index: 100;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+/* --- Styles généraux --- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  color: #222;
+}
+
+/* --- Header et navigation --- */
+header {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav ul {
+  display: flex; /* flex pour la barre de navigation */
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+nav a:hover {
+  background-color: #ffcc00; /* hover intéressant */
+  color: #004080;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* --- Main --- */
+main {
+  padding: 20px;
+}
+
+/* --- Grille --- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.grid img {
+  width: 100%;
+  border: 2px solid #004080;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+/* --- Flex --- */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-around;
+}
+.flex img {
+  width: 30%;
+  border: 2px solid #004080;
+  padding: 5px;
+  border-radius: 10px;
+}
+.flex img:nth-child(odd) {
+  border-radius: 20px; /* nth-child exemple */
+}
+
+/* --- Footer --- */
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
